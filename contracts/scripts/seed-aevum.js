@@ -81,7 +81,7 @@ async function main() {
     }
 
     const tx1 = await press.createRelease(
-      4_500_000n, // 4.50 tUSD8 (friendly for 5 tUSD8 faucet balance)
+      500_000n, // 0.50 tUSD8 (friendly for 1.0 tUSD8 web faucet drip)
       24 * 3600, // 24h refundable trial
       100,
       "Aevum Sub-Second Granular DSP Engine",
@@ -94,7 +94,7 @@ async function main() {
     await tx1.wait();
 
     const tx2 = await press.createRelease(
-      2_000_000n, // 2.00 tUSD8
+      250_000n, // 0.25 tUSD8 (friendly for 1.0 tUSD8 web faucet drip)
       3600, // 1h refundable trial
       0, // unlimited edition
       "Post-Quantum Telemetry Benchmark Corpus",
@@ -105,6 +105,21 @@ async function main() {
     );
     console.log(`Publishing SKU #2 (${tx2.hash})...`);
     await tx2.wait();
+  } else {
+    const r1 = await press.getRelease(1);
+    if (r1.publisher.toLowerCase() === deployer.address.toLowerCase() && r1.price > 1_000_000n) {
+      const c1 = await press.configureRelease(1, true, 500_000n);
+      console.log(`Repricing SKU #1 to 0.50 tUSD8 (${c1.hash})...`);
+      await c1.wait();
+    }
+    if (count >= 2n) {
+      const r2 = await press.getRelease(2);
+      if (r2.publisher.toLowerCase() === deployer.address.toLowerCase() && r2.price > 1_000_000n) {
+        const c2 = await press.configureRelease(2, true, 250_000n);
+        console.log(`Repricing SKU #2 to 0.25 tUSD8 (${c2.hash})...`);
+        await c2.wait();
+      }
+    }
   }
 
   console.log(`Seeded studio "${studioName}" on ${network.name}. Total releases: ${await press.releaseCount()}`);
