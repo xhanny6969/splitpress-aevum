@@ -67,5 +67,5 @@ SplitPress turns QDay Aevum `tUSD8` (`0x456569838f1d43009A91ebA4263147Afd7233483
 - **SplitPress:** [`0xE59c6513cdaaE3EFE87376769B6E8D854fFFFEF2`](https://explorer-test.qday.info/address/0xE59c6513cdaaE3EFE87376769B6E8D854fFFFEF2)
 - **GitHub Repository:** https://github.com/xhanny6969/splitpress-aevum
 - **Live Demo App:** https://xhanny6969.github.io/splitpress-aevum/
-- **2-Minute Demo Video:** https://github.com/xhanny6969/splitpress-aevum/releases/download/v1.0.0/splitpress-demo.mp4
+- **2-Minute Demo Video:** https://youtu.be/VbDtP8uRdnQ
 ```

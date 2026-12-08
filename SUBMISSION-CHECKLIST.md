@@ -27,7 +27,7 @@ Target deadline: **11 Dec 2026, 15:00 WIB** (08:00 UTC) | Internal submit target
 - [x] Seeded `Kinetik Audio Lab` + `SKU #1` (`0.50 tUSD8`) + `SKU #2` (`0.25 tUSD8`) with live collaborator splits, and verified gasless EIP-3009 relay via `agent:aevum` (block `5159898`, tx `0x7ac77f7c...`, `active license=true`).
 - [x] Published clean public repo `https://github.com/xhanny6969/splitpress-aevum` (`0` secrets).
 - [x] Deployed live frontend to GitHub Pages: `https://xhanny6969.github.io/splitpress-aevum/`.
-- [x] Produced and published 2-minute 1080p narrated demo video: `https://github.com/xhanny6969/splitpress-aevum/releases/download/v1.0.0/splitpress-demo.mp4`.
+- [x] Produced and published 2-minute 1080p narrated demo video: `https://youtu.be/VbDtP8uRdnQ` (MP4 mirror on GitHub Release `v1.0.0`).
 
 ## Final Step
 - [ ] Submit BUIDL on `https://dorahacks.io/hackathon/qday/detail` before **11 Dec 2026, 15:00 WIB**.
