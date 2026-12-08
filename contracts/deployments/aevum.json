@@ -1,0 +1,12 @@
+{
+  "chainId": 44005,
+  "deployBlock": 5159232,
+  "deployedAt": "2026-12-08T02:00:17.712Z",
+  "deployer": "0xBd062c7D90a76f9D8384FF30f6C546e35e2a79D5",
+  "tUSD8": "0x456569838f1d43009A91ebA4263147Afd7233483",
+  "StudioRegistry": "0x6F601dc4Ae10f29475856ceEb8aA0873dFe1ac29",
+  "StudioRegistryTx": "0x6d2f73ba81807e0541f3959f0dbad5eec7ccabc68145033684d8353948a187d3",
+  "SplitPress": "0xE59c6513cdaaE3EFE87376769B6E8D854fFFFEF2",
+  "SplitPressTx": "0x0d4e53c8dfe169206e5e9103f83885e22896a3e5668330225c3f0d1d43ad8195",
+  "maxReleasePrice": "2000000000"
+}

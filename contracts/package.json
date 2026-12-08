@@ -1,0 +1,26 @@
+{
+  "name": "splitpress-contracts",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "SplitPress smart contracts: refundable ERC-1155 digital ownership licenses, collaborator revenue splits, and EIP-3009 tUSD8 checkout on QDay Aevum",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:aevum": "hardhat run scripts/deploy.js --network aevum",
+    "seed:aevum": "hardhat run scripts/seed-aevum.js --network aevum",
+    "verify-studio:aevum": "hardhat run scripts/verify-studio.js --network aevum",
+    "agent:aevum": "hardhat run scripts/agent-buy.js --network aevum",
+    "agent:local": "hardhat run scripts/agent-buy.js --network localhost",
+    "demo:local": "hardhat run scripts/local-demo.js --network localhost",
+    "check:tusd8": "node scripts/check-tusd8.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "5.0.0",
+    "hardhat": "2.30.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "5.0.2",
+    "dotenv": "^16.4.5"
+  }
+}

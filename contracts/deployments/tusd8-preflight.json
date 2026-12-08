@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-08T01:43:20.673Z",
+  "rpc": "https://rpc-test.qday.info",
+  "chainId": 44005,
+  "blockNumber": 5158227,
+  "token": "0x456569838f1d43009A91ebA4263147Afd7233483",
+  "name": "tUSD8",
+  "symbol": "tUSD8",
+  "version": "2",
+  "decimals": 6,
+  "domainSeparatorOnChain": "0x7838e6c46f8f9874236c9747d9896552a03d22c7c3e701b198879de2cb658022",
+  "domainSeparatorExpected": "0x7838e6c46f8f9874236c9747d9896552a03d22c7c3e701b198879de2cb658022",
+  "domainMatches": true,
+  "proxyImplementation": "0xD6bE708F41b07b2F4A7B48889b8e16626e317597",
+  "proxySlot": "zos (Circle FiatTokenProxy)",
+  "selectors": {
+    "receiveWithAuthorization(address,address,uint256,uint256,uint256,bytes32,uint8,bytes32,bytes32)": {
+      "selector": "0xef55bec6",
+      "present": true
+    },
+    "receiveWithAuthorization(address,address,uint256,uint256,uint256,bytes32,bytes)": {
+      "selector": "0x88b7ab63",
+      "present": true
+    },
+    "authorizationState(address,bytes32)": {
+      "selector": "0xe94a0102",
+      "present": true
+    }
+  }
+}

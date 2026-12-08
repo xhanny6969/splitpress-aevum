@@ -1,0 +1,101 @@
+@import "@fontsource-variable/newsreader";
+@import "@fontsource/ibm-plex-sans/400.css";
+@import "@fontsource/ibm-plex-sans/500.css";
+@import "@fontsource/ibm-plex-sans/600.css";
+@import "@fontsource/ibm-plex-mono/400.css";
+@import "@fontsource/ibm-plex-mono/500.css";
+@import "tailwindcss";
+
+/* Design tokens: see app/DESIGN.md for rationale and WCAG AA contrast ratios. */
+@theme {
+  --color-canvas: #f3f0e6;
+  --color-plate: #fcfbf7;
+  --color-hairline: #d2cbb8;
+  --color-carbon: #141517;
+  --color-graphite: #4a4e54;
+  --color-forest: #145a36;
+  --color-forest-wash: #e1f2e8;
+  --color-amber: #734800;
+  --color-amber-wash: #faecd2;
+  --color-signal: #c23b12;
+  --color-signal-wash: #fbe5dd;
+
+  --font-display: "Newsreader Variable", Georgia, serif;
+  --font-sans: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    background: var(--color-canvas);
+    color: var(--color-carbon);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 500;
+    letter-spacing: -0.015em;
+  }
+  a[href],
+  button:not(:disabled),
+  summary,
+  select,
+  label[for],
+  input[type="checkbox"],
+  input[type="radio"] {
+    cursor: pointer;
+  }
+  button:disabled,
+  input:disabled,
+  select:disabled {
+    cursor: not-allowed;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-carbon);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: var(--color-amber-wash);
+  }
+}
+
+@layer components {
+  /* Die-cut ERC-1155 license keycard with subtle punch-notch top border */
+  .keycard {
+    position: relative;
+    background: var(--color-plate);
+    border: 1.5px solid var(--color-carbon);
+    border-radius: 2px;
+    box-shadow: 4px 4px 0 var(--color-carbon);
+  }
+  .keycard-mint {
+    animation: keycard-pop 160ms ease-out;
+  }
+  .notch-divider {
+    position: relative;
+    border-top: 1.5px dashed var(--color-hairline);
+  }
+}
+
+@keyframes keycard-pop {
+  from {
+    transform: translateY(4px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .keycard-mint {
+    animation: none;
+  }
+  * {
+    transition: none !important;
+  }
+}

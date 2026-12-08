@@ -1,0 +1,43 @@
+THIRD-PARTY SOFTWARE NOTICES AND INFORMATION
+
+SplitPress incorporates open-source packages listed below. Each dependency retains its original copyright notice and permissive license.
+
+1. OpenZeppelin Contracts (@openzeppelin/contracts 5.0.2)
+   License: MIT License
+   Copyright (c) 2016-2024 zOS Global Limited and contributors
+   https://github.com/OpenZeppelin/openzeppelin-contracts
+
+2. React & React DOM (react, react-dom 19.3.1)
+   License: MIT License
+   Copyright (c) Meta Platforms, Inc. and affiliates.
+   https://github.com/facebook/react
+
+3. viem (2.58.10)
+   License: MIT License
+   Copyright (c) 2023-present weth, LLC
+   https://github.com/wevm/viem
+
+4. Vite (8.4.1) & @vitejs/plugin-react (6.3.1)
+   License: MIT License
+   Copyright (c) 2019-present VoidZero Inc. & Vite Contributors
+   https://github.com/vitejs/vite
+
+5. Tailwind CSS & @tailwindcss/vite (4.3.5)
+   License: MIT License
+   Copyright (c) Tailwind Labs, Inc.
+   https://github.com/tailwindlabs/tailwindcss
+
+6. qrcode (1.5.4)
+   License: MIT License
+   Copyright (c) 2012 Ryan Day
+   https://github.com/soldair/node-qrcode
+
+7. Fontsource Packages (@fontsource-variable/newsreader, @fontsource/ibm-plex-sans, @fontsource/ibm-plex-mono 5.3.0)
+   Font Licenses: SIL Open Font License 1.1 (OFL-1.1)
+   Packaging License: MIT License
+   https://github.com/fontsource/fontsource
+
+8. Hardhat & @nomicfoundation/hardhat-toolbox (2.30.0 / 5.0.0)
+   License: MIT License
+   Copyright (c) Nomic Foundation
+   https://github.com/NomicFoundation/hardhat
