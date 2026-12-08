@@ -49,6 +49,7 @@ const SKIP_DIRS = new Set([
   "node_modules",
   ".git",
   ".vercel",
+  "demo",
   "cache",
   "artifacts",
   "dist",

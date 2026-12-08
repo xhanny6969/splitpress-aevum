@@ -80,8 +80,8 @@ SplitPress combines **Digital Ownership**, **Decentralized Payments**, **Agent-R
 | `StudioRegistry` | [`0x6F601dc4Ae10f29475856ceEb8aA0873dFe1ac29`](https://explorer-test.qday.info/address/0x6F601dc4Ae10f29475856ceEb8aA0873dFe1ac29) |
 | `SplitPress` | [`0xE59c6513cdaaE3EFE87376769B6E8D854fFFFEF2`](https://explorer-test.qday.info/address/0xE59c6513cdaaE3EFE87376769B6E8D854fFFFEF2) |
 
-Live Deployment URL: `<add Vercel deployment URL>`
-Demo Video URL: `<add 2-minute demo video URL>`
+Live Deployment URL: https://xhanny6969.github.io/splitpress-aevum/
+Demo Video URL: https://github.com/xhanny6969/splitpress-aevum/releases/download/v1.0.0/splitpress-demo.mp4
 
 ---
 

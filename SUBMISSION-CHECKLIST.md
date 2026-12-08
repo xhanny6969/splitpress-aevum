@@ -21,11 +21,13 @@ Target deadline: **11 Dec 2026, 15:00 WIB** (08:00 UTC) | Internal submit target
 - [x] `docs/VIDEO-SCRIPT.md` ready for 2-minute demo recording.
 - [x] `docs/DORAHACKS-SUBMISSION.md` ready with <= 280-char tagline (247 chars) and full BUIDL copy.
 
-## Remaining Operator HUMAN GATE Steps
-- [ ] Claim `tQDAY` + `tUSD8` from `https://faucet.qday.info/en` to 2 testnet wallets (Wallet 1: deployer/publisher; Wallet 2: co-author/agent buyer).
-- [ ] Fill `PRIVATE_KEY`, `COAUTHOR_A`, and `AGENT_PRIVATE_KEY` in `contracts/.env` locally.
-- [ ] Run `npm.cmd run deploy:aevum`, `npm.cmd run seed:aevum`, and `npm.cmd run agent:aevum`.
-- [ ] Publish clean repo with `node scripts/publish-github.mjs splitpress-aevum`.
-- [ ] Deploy `app/` to Vercel (`Root Directory = app`) with `VITE_*` variables from `deploy:aevum` output.
-- [ ] Record 2-minute demo video and submit BUIDL on `https://dorahacks.io/hackathon/qday/detail`.
-- [ ] Update `README.md` (Live URL + Video URL) and `hackathon-ops/STATUS.md` with DoraHacks confirmation.
+## Completed Deployment & Release Steps
+- [x] Claimed `tQDAY` + `tUSD8` from `https://faucet.qday.info/en` to 2 testnet wallets.
+- [x] Deployed `StudioRegistry` (`0x6F601dc4Ae10f29475856ceEb8aA0873dFe1ac29`) and `SplitPress` (`0xE59c6513cdaaE3EFE87376769B6E8D854fFFFEF2`) on QDay Aevum Testnet (Chain 44005, block `5159224`).
+- [x] Seeded `Kinetik Audio Lab` + `SKU #1` (`0.50 tUSD8`) + `SKU #2` (`0.25 tUSD8`) with live collaborator splits, and verified gasless EIP-3009 relay via `agent:aevum` (block `5159898`, tx `0x7ac77f7c...`, `active license=true`).
+- [x] Published clean public repo `https://github.com/xhanny6969/splitpress-aevum` (`0` secrets).
+- [x] Deployed live frontend to GitHub Pages: `https://xhanny6969.github.io/splitpress-aevum/`.
+- [x] Produced and published 2-minute 1080p narrated demo video: `https://github.com/xhanny6969/splitpress-aevum/releases/download/v1.0.0/splitpress-demo.mp4`.
+
+## Final Step
+- [ ] Submit BUIDL on `https://dorahacks.io/hackathon/qday/detail` before **11 Dec 2026, 15:00 WIB**.
